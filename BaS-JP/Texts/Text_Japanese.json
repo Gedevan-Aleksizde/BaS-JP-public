@@ -1036,6 +1036,13 @@
           "text": "敵を先によろめかせておけば、「傀儡人形」で楽に持ち上げられる。",
           "spriteAddress": null,
           "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "57",
+          "text": "重い鈍器は、盾を構えている敵をも怯ませられる。",
+          "spriteAddress": "",
+          "videoAddress": ""
         }
       ]
     },
@@ -4579,6 +4586,13 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "UninstallAllModAction",
+          "text": "全てのModをアンインストールしようとしています。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "GeneralConfirmation",
           "text": "続行してもよろしいですか。",
           "spriteAddress": null,
@@ -4628,10 +4642,52 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "UninstallModDependencyFail",
+          "text": "%1 に依存しているModがあります。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "UninstallModDependenciesFail",
           "text": "%1に%2のmodが依存しています。",
           "spriteAddress": null,
           "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "UninstallAllDependencies",
+          "text": "このModには依存しているModがあります。全てアンインストールしますか。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "ModConflict",
+          "text": "このModは %2 と競合しています。 %1 をインストールするために %2 をアンインストールします。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "InvalidMod",
+          "text": "%1 は有効なModではありません。マニフェストファイルが欠落しているか不正です。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "InvalidDependencies",
+          "text": "無効な依存関係",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "InvalidDependenciesMessage",
+          "text": "%1 の依存しているModはあなたのプラットフォームで使用できないか、ダウンロード可能なファイルがありません。続行しますか。",
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
@@ -15058,21 +15114,21 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibCrystalCore_1",
+          "id": "CrystalCore_1",
           "text": "クリスタルの核か。とてつもなく貴重な品だが…、俺がクリスタルの核を売っていると知れれば、島中の力に飢えた魔術師どもが殺到して、力づくで奪おうとするだろう。悪いがこいつには買い値をつけられないぜ。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibCrystalCore_2",
+          "id": "CrystalCore_2",
           "text": "クリスタルの核か…、とうとうやったな。それを手にすれば強大な力が手に入る。だが聞け、一人の人間が手にする力が強ければ強いほど、その目は曇っていくものだ。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibCrystalCore_3",
+          "id": "CrystalCore_3",
           "text": "ほほう…、ギルドが知れば大慌てだろうな。だが、どんな値をつけようと、原則として俺はクリスタルの核を売りに出せない。あまりに大きな力は、一人の人間では御しきれないものだ…。そして大きすぎる力は、自分こそはその力を持つに値する、と人に思い込ませようとしてくる。あらゆる手を使って誘惑してくるんだ。",
           "spriteAddress": null,
           "videoAddress": null
@@ -15128,42 +15184,42 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibSwordOfNaa_1",
+          "id": "SwordOfNaa_1",
           "text": "一体何を持ってるんだ。ダルガリアの品か。うわっ、こいつは熱すぎて触れられん。これはあんたの手元に残しておけ。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibSwordOfNaa_2",
+          "id": "SwordOfNaa_2",
           "text": "こいつは… ダルガリアの剣か。こいつには値がつけられないほど価値がある。手放さずにいたほうがいい。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibSwordOfNaa_3",
+          "id": "SwordOfNaa_3",
           "text": "信じられん。本物のダルガリアの剣じゃないか。お前を殺してでもうばいとろうとする連中だって現れそうだ。こんなヤバい代物は、俺にはリスクが大きすぎて売り捌けないな。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibWristBlade_1",
+          "id": "WristBlade_1",
           "text": "暗殺者のための究極の道具だ。これを使うまさにその瞬間まで、刃を隠しておける。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibWristBlade_2",
+          "id": "WristBlade_2",
           "text": "この武器の正確な起源はわかっていない。ハル゠ティブの暗殺者ギルドで使われていたという噂が有名だ。だが俺は嘘だと思う。この造りはハル゠ティブの職人のものとは全く違う。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "KharTibWristBlade_3",
+          "id": "WristBlade_3",
           "text": "このからくりには実に魅入られる。俺も仕組みを完全には理解できないが。",
           "spriteAddress": null,
           "videoAddress": null
