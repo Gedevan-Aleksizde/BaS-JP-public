@@ -1507,7 +1507,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "LoadHome",
-          "text": "自宅をロードする",
+          "text": "自宅を読み込む",
           "spriteAddress": null,
           "videoAddress": null
         },
@@ -5063,14 +5063,14 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "Path",
-          "text": "経路",
+          "text": "スキルツリー",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DualPathSkills",
-          "text": "二重経路スキル",
+          "text": "二重ツリースキル",
           "spriteAddress": null,
           "videoAddress": null
         },
