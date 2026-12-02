@@ -97,6 +97,13 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Swimming",
+          "text": "水中を進むには、腕で泳ぐ動作を真似よう。",
+          "spriteAddress": null,
+          "videoAddress": "Bas.Video.Swimming"
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "SwimmingMessage",
           "text": "水中を進むには、両腕で泳ぐジェスチャーをしよう。",
           "spriteAddress": null,
@@ -158,14 +165,14 @@
           "spriteAddress": null,
           "videoAddress": "Bas.Video.WallJump"
         },
-         {
+        {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "Stealth",
           "text": "方向転換スティックを下に倒すとしゃがむ。しゃがんでいるときは静かに移動できるので、敵に気づかれずにすり抜けたり、隠密攻撃をしかけることもできる。",
           "spriteAddress": null,
           "videoAddress": null
         },
-         {
+        {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "TelekinesisRepel",
           "text": "「押す」ボタンを押せば、念動力で掴んでいる物体を押し出せる。この能力を使って上の落とし戸を開こう。",
@@ -770,7 +777,7 @@
           "text": "短剣の威力は弱いが、突き刺すことで柔らかい防具を楽に貫通し、相手の弱点を簡単に狙える。投げればさらに大きなダメージを与えられるだろう。",
           "spriteAddress": null,
           "videoAddress": null
-        },       
+        },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "21",
@@ -897,7 +904,7 @@
           "spriteAddress": null,
           "videoAddress": null
         },
-         {
+        {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "18",
           "text": "メイスは革や鎖の鎧などの柔らかい防具に対して弱いが、素肌やプレートアーマーに対してはかなり効果的だ。",
@@ -918,7 +925,7 @@
           "spriteAddress": null,
           "videoAddress": null
         },
-                {
+        {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "22",
           "text": "盾や投擲ナイフなどの一部のアイテムは、持っているほうの手で魔力を込められる。同様に、弓手で矢に魔力を込められる。",
@@ -4969,7 +4976,7 @@
           "spriteAddress": null,
           "videoAddress": null
         },
-         {
+        {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "PermaDeathMessage",
           "text": "あなたは死んだ。\nあなたの冒険はここで終わりだ",
@@ -5494,7 +5501,13 @@
           "spriteAddress": null,
           "videoAddress": null
         },
-        
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "GolemTier",
+          "text": "ゴーレムのレベル",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "District",
@@ -6588,7 +6601,7 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DalgarianMuseum",
           "text": "ダルガリアの博物館",
-         "spriteAddress": "",
+          "spriteAddress": "",
           "videoAddress": ""
         },
         {
@@ -8415,7 +8428,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "BoostJumpDescription",
-          "text": "下方へ「重力プッシュ」を放つと自分自身を跳ね上げられる。空中にいるときは、いずれかの方向へ自分を押し出せる。このスキルを解放すると、重力魔法のチャージ速度と押し出す力も強化される。",
+          "text": "下方へ「重力圧」を放つと自分自身を跳ね上げられる。空中にいるときは、いずれかの方向へ自分を押し出せる。このスキルを解放すると、重力魔法のチャージ速度と押し出す力も強化される。",
           "spriteAddress": null,
           "videoAddress": null
         },
@@ -9563,7 +9576,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "GravityName",
-          "text": "重力プッシュ",
+          "text": "重力圧",
           "spriteAddress": null,
           "videoAddress": null
         },
@@ -9774,6 +9787,48 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "CupbendingDescriptionCast",
           "text": "...何て。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FocusChargeName",
+          "text": "集中充電",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FocusChargeDescription",
+          "text": "「電撃放射」の充填中にグリップ操作を行うと、大量の集中力を消費して即座に魔法を過充填できる。過充填された雷撃は敵の動きを遅くする。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FocusFireName",
+          "text": "集中火炎",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FocusFireDescription",
+          "text": "「火炎球」の充填中にグリップ操作を行うと、大量の集中力を消費して即座に呪文を過充填できる。過充填された火炎球は着弾時に爆発する。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FocusPushName",
+          "text": "集中圧",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FocusPushDescription",
+          "text": "「重力圧」の充填中にグリップ操作を行うと、大量の集中力を消費して即座に呪文を過充填できる。過充填された重力圧を受けた敵は、無防備な状態で宙に浮き上がる。",
           "spriteAddress": null,
           "videoAddress": null
         }
@@ -12282,6 +12337,13 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "TheEyeMessageToAcolytes_1Title",
           "text": "ヘメネトの循環はまもなく終わる (2/2)",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "TheEyeMessageToAcolytes",
+          "text": "純血者、修魔士、魔導士、魔範師諸君よ、\n\tヘメネトの循環はまもなく終わる。カヨスヴァの目は夜空からこれまで以上に明るく照らし、我らを見守っている。そして我らも彼女を見上げる。今のところ、ヘメネトを転生させるほど強力な魔法使いは現れていないが、油断してはならない。次の時代まで彼らに我らを支配させはしない。我らは古き教えの鎖から自らを解き放つのだ。ヘメネトの統治は終わった。\n<align=\"right\">（1/2）",
           "spriteAddress": null,
           "videoAddress": null
         },
@@ -18714,7 +18776,7 @@
       "name": "飾り壷",
       "description": ""
     },
-        {
+    {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
       "id": "SpellFire",
       "name": "火炎",
@@ -19487,7 +19549,8 @@
       "id": "ApparelRaktaShoulders",
       "name": "ラクタ精鋭兵の肩甲",
       "description": "ラクタの精鋭兵が身につけている、装飾のある高品質な防具だ。"
-    }, {
+    },
+    {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
       "id": "AxeSentaraBoardingAxe",
       "name": "接舷用の斧",
@@ -19765,6 +19828,114 @@
     },
     {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "Flail",
+      "name": "メテオフレイル",
+      "description": "クリスタルのエネルギーが宿ったマドル製のフレイルで、繋ぎ手から離れては再び戻ってくるという独特な特性を持っている。自分自身を傷つけずに使いこなせるようになるまでには長い年月を要するとされており、特に危険な武器である。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "AxeShortMadlu",
+      "name": "矢印型の斧",
+      "description": "マドル風の、極めて鋭利かつ洗練された斧だ。他の多くの斧とは異なり、作業に使える広い刃面を持ちながらも、滑らかで軽快な振りを可能としている。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluChainblade",
+      "name": "回転する波打つ刃",
+      "description": "あらゆる種類の切断、貫通、切除工作に用いられる、クリスタルを組み込んだマドル製の道具だ。あまりにも有効であるゆえに、時には戦闘にも使用される。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluGrappleStaff",
+      "name": "グラッピングスタッフ",
+      "description": "本来はクリスタルを安全に扱うために考案されたクリスタルを組み込んだ装置だが、あらゆる種類の作業や戦闘にも役立つことが分かった。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "SpearMadluBident",
+      "name": "バイデント",
+      "description": "鋭利で致命的な威力を誇る狩猟用槍だ。独特な二股の穂先を備えており、より大きなダメージを与えられるだけでなく、突き刺した獲物をより確実に捕捉することが可能だ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "SwordLongMadluKonda",
+      "name": "マドルの幅広剣",
+      "description": "斬撃力を最大限に高める独自の設計が施されたマドル製の剣で、柔らかい防具の切断で驚くべき威力を発揮する。幅広の刀身を持ち、突き攻撃用の尖った先端はない。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "WristClaws",
+      "name": "鉤爪",
+      "description": "獣に着想を得た、片手で持つ武器だ。使用者の拳を強化し、機動性と速さを維持しつつ、極めて致命的な刃の威力を発揮する。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "Boomerang",
+      "name": "狩猟ブーメラン",
+      "description": "生物に目をつけ、追跡できる、魔術を帯びた投擲武器である。空気力学と魔術の融合により、自らの意思で投擲者の元へと戻ってくる。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "ImbueTool_Fire",
+      "name": "炎の付与装置",
+      "description": "使用者が呪文を唱える必要なく、物体に火炎魔法を付与できるセンタラの道具だ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "ImbueTool_Gravity",
+      "name": "重力の付与装置",
+      "description": "使用者が呪文を唱える必要なく、物体に重力魔法を付与できるセンタラの道具だ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "ImbueTool_Lightning",
+      "name": "雷の付与装置",
+      "description": "使用者が呪文を唱えることなく、物体に雷撃魔法を付与できるセンタリラ道具。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluBoots",
+      "name": "マドルのすね当て",
+      "description": "過酷な天候から足を守り、氷や雪の中を力強く踏みしめられるマドルの防寒・防雪仕様の装甲靴。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluChest",
+      "name": "マドルの耐火胸当て",
+      "description": "クリスタルが埋め込まれたマドルの戦士の鎧だ。飛来する火炎弾の被害を受けずに弾き返せる。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluHandL",
+      "name": "マドルの左手用籠手",
+      "description": "物理的な打撃と凍傷の脅威の双方から身を守るために作られた、装甲付きのマドル製の籠手だ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluHandR",
+      "name": "マドルの右手用籠手",
+      "description": "物理的な打撃と凍傷の脅威の双方から身を守るために作られた、装甲付きのマドル製の籠手だ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluHelmet",
+      "name": "マドルの祖先の仮面",
+      "description": "仮面付きのマドルの兜だ。彼らの文化の古代の戦士を模している。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluLegs",
+      "name": "マドルのキュイス",
+      "description": "最大限の防護力を実現するタセットを備えたマドル製の脚部防具だ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
+      "id": "MadluShoulders",
+      "name": "マドルの肩甲",
+      "description": "マドル製の断熱能力のある肩の鎧だ。寒冷地での戦闘向けに作られている。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Item, ThunderRoad",
       "id": "Chandelier",
       "name": "シャンデリア",
       "description": null
@@ -19888,7 +20059,7 @@
       "id": "ApparelImprovisedPants",
       "name": "出来合いの股引き",
       "description": null
-    } 
+    }
   ],
   "waves": [
     {
