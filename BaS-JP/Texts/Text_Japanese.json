@@ -156,7 +156,7 @@
           "id": "ClimbingOverLedge",
           "text": "崖を登る際に、崖の縁を掴んんでる時にジャンプを長押ししながら前進すると、自分の身体を持ち上げられる。さらにこのとき、腕を下方向へ押し出せば持ち上がる距離が増加する。",
           "spriteAddress": null,
-          "videoAddress": null
+          "videoAddress": "Bas.Video.WallJump"
         },
          {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
@@ -1043,6 +1043,20 @@
           "text": "重い鈍器は、盾を構えている敵をも怯ませられる。",
           "spriteAddress": "",
           "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "58@MadluMountains",
+          "text": "「マドルの中和器」マップの自然環境による落雷は、チートメニューで無効にできる。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "59@MadluMountains",
+          "text": "頭上に剣を掲げて雷を受け止めよう。武器に莫大な力が充填され、それを的に向けてぶつけられる。",
+          "spriteAddress": "",
+          "videoAddress": ""
         }
       ]
     },
@@ -1094,6 +1108,13 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "TooltipExternalCameraRoy",
+          "text": "Dパッドの左を押すと、外部視点カメラが有効になり、右を押せば外部視点カメラの位置を固定できる。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "TooltipScreenshotOculusTouch",
           "text": "スクリーンショットを撮るときは「X」と「Y」を同時に押す。",
           "spriteAddress": null,
@@ -1136,8 +1157,15 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "TooltipScreenshotRoy",
+          "text": "Dパッドの上を押すとスクリーンショットを撮影できる。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "TooltipSlowmotionScale",
-          "text": "警告 0.5未満にすると物理演算に不具合が発生するおそれがあります。",
+          "text": "警告 0.5未満にすると物理演算に不具合が発生するおそれがある。",
           "spriteAddress": null,
           "videoAddress": null
         },
@@ -1145,6 +1173,13 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "TooltipSeatedMode",
           "text": "アバターに合わせて身長を調整するために、このオプションを有効にしてください。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RandomLightningTooltip",
+          "text": "「マドルの中和器」のマップの自然環境による落雷の有効無効を切り替えられる。",
           "spriteAddress": null,
           "videoAddress": null
         }
@@ -5840,10 +5875,17 @@
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
-          "id": "Khar-Tib",
+          "id": "KharTib",
           "text": "ハル゠ティブ",
           "spriteAddress": null,
           "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Madlu",
+          "text": "マドル",
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
@@ -6511,71 +6553,71 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "OutpostLibrary",
           "text": "前哨基地の図書室",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "OutpostWatermill",
           "text": "前哨基地の水車小屋",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "OutpostFallenCorridor",
           "text": "前哨基地の崩落した回廊",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "OutpostChapel",
           "text": "前哨基地の礼拝堂",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "OutpostCoastalFort",
           "text": "前哨基地の海岸の砦",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DalgarianMuseum",
           "text": "ダルガリアの博物館",
-          "spriteAddress": null,
-          "videoAddress": null
+         "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DalgarianRefinary",
           "text": "ダルガリアの精製機",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DalgarianSenate",
           "text": "ダルガリアの元老院議場",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DalgarianForge",
           "text": "ダルガリアの鍛冶場",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "DalgarianTemple",
           "text": "ダルガリアの寺院",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
@@ -6604,6 +6646,104 @@
           "text": "ダルガリアの闘技場",
           "spriteAddress": "",
           "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluMountains",
+          "text": "マドルの中和器",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluMountainsDescription",
+          "text": "マドルの首都の境界を定める、無数の基地の一つだ。都市の災害防護システムで生み出された魔法エネルギーの余剰分を処理することに使われている。",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "DalgarianMonumentalWaterfall",
+          "text": "ダルガリアの滝",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "DalgarianMonumentalWaterfallDescription",
+          "text": "ダルガリアの遺跡の断崖を走るいくつもの滝が流れ落ちる貯水池だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "DalgarianTownsquare",
+          "text": "ダルガリアの街の広場",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "DalgarianTownsquareDescription",
+          "text": "ダルガリアの遺跡の中に隠された、街の中心のような場所だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "OutpostBelowTheBridge",
+          "text": "前哨基地の地下道",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "OutpostBelowTheBridgeDescription",
+          "text": "古い橋の遺跡の下にあるい危険な足場だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "OutpostCliffTerrace",
+          "text": "前哨基地のテラス",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "OutpostCliffTerraceDescription",
+          "text": "崖にあるテラスだ。海への絶景が広がっている。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "DalgarianUndergroundLake",
+          "text": "ダルガリアの湖",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "DalgarianUndergroundLakeDescription",
+          "text": "ダルガリアの遺跡のさらに奥地の山の下に広がる、大きな地底湖だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "OutpostViaductZipline",
+          "text": "前哨基地の高架橋",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "OutpostViaductZiplineDescription",
+          "text": "崖に沿った道をつなぐ古い橋だ。",
+          "spriteAddress": null,
+          "videoAddress": null
         }
       ]
     },
@@ -15032,239 +15172,239 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibArmour_1",
           "text": "頑丈さが感触でわかるだろう。ハル゠ティブは砂漠に住む変わった生き物の殻から鎧を作るらしい。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibArmour_2",
           "text": "砂漠では、金属や布といったものはなかなか手に入らない、だがハル゠ティブは手に入るものだけで最善を尽くしたってことだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibArmour_3",
           "text": "俺としては砂は苦手だ。ざらざらして、粗くて、いらいらする、そんなのがどこにでもある。だから、身につける前によく振っておけ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibBombFire_1",
           "text": "その瓶の中には劫火が詰まってるぞ。取り扱いには注意だ。絶対に近くでパイプに火をつけたりするんじゃないぞ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibBombFire_2",
           "text": "ハル゠ティブの砂漠の熱は暴力的だが、こんなものを浴びるよりは何週間も砂漠をさまようほうを選ぶね。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibBombGravity_1",
           "text": "壁を駆け上る必要があるなら、こいつを足元に投げつけて吹き飛んで行け。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibBombLightning_1",
           "text": "強大な魔術師が杖から放った電撃で、相手を真っ二つに切り裂くのを見たことがあるか。そう、ハル゠ティブはその力を小瓶に詰め込むことに成功したんだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibBombLightning_2",
           "text": "この爆弾は、必殺の威力と、炸裂した後に残された惨状でハル゠ティブじゃ有名だ。背筋が寒くなるぜ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibBombGeneric_Special",
           "text": "ランプ用の油か。ロープか。爆弾か。欲しいものをくれてやる。代金さえ払ってくれりゃあな。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibCrossbow_1",
           "text": "クロスボウは弓の不得手な人間にとっては良い選択だ。狙いを付けるのが簡単で、弓を引いたまま踏ん張る必要もない。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibCrossbow_2",
           "text": "クロスボウの射撃は簡単だ。ハル゠ティブの小規模な部族の、戦闘訓練を受けてない民が防衛のために使うには魅力的な武器だ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibCrossbow_3",
           "text": "センタラの発明家がハル゠ティブのクロスボウを改良しようとして作った、面白い図面を見たことがある。回転する「筒」が付いているんだ。発想はすごいが、実際にはうまく動きゃしないだろう。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "CrystalCore_1",
           "text": "クリスタルの核か。とてつもなく貴重な品だが…、俺がクリスタルの核を売っていると知れれば、島中の力に飢えた魔術師どもが殺到して、力づくで奪おうとするだろう。悪いがこいつには買い値をつけられないぜ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "CrystalCore_2",
           "text": "クリスタルの核か…、とうとうやったな。それを手にすれば強大な力が手に入る。だが聞け、一人の人間が手にする力が強ければ強いほど、その目は曇っていくものだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "CrystalCore_3",
           "text": "ほほう…、ギルドが知れば大慌てだろうな。だが、どんな値をつけようと、原則として俺はクリスタルの核を売りに出せない。あまりに大きな力は、一人の人間では御しきれないものだ…。そして大きすぎる力は、自分こそはその力を持つに値する、と人に思い込ませようとしてくる。あらゆる手を使って誘惑してくるんだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_1",
           "text": "ハル゠ティブの職人技には何度も驚かされる。骨を散りばめた細かく優雅な装飾の武器だ。実に見事だ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_2",
           "text": "湾曲した刀身はハル゠ティブ特有のものだ。湾曲した刀身は、相手の肌に食らいつくというより走るから、彼らは簡単に傷を負わせられるんだ。だからこういうのは避けるのが一番だ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_3",
           "text": "ハル゠ティブは実に機知に富んでいる。この武器に見られるような骨は、主に砂漠に住む生物から取られたものだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_4",
           "text": "お目が高いな。これはハル゠ティブの伝統的な武器だ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_5",
           "text": "この武器はハル゠ティブの発祥だ。きっと役に立つだろう。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_6",
           "text": "ハル゠ティブの戦士は戦いの前に太陽の下で刃を清めると、エラデン人が噂しているのを聞いたことがある。そうすれば敵にさらに炎ダメージを与えられるんだと。ただの作り話だろう。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibGenericWeapon_7",
           "text": "両端に刃のある槍を扱う奴を見たことがあるか。南のほうでは魔術師の間でかなり人気があるらしい。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "SwordOfNaa_1",
           "text": "一体何を持ってるんだ。ダルガリアの品か。うわっ、こいつは熱すぎて触れられん。これはあんたの手元に残しておけ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "SwordOfNaa_2",
           "text": "こいつは… ダルガリアの剣か。こいつには値がつけられないほど価値がある。手放さずにいたほうがいい。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "SwordOfNaa_3",
           "text": "信じられん。本物のダルガリアの剣じゃないか。お前を殺してでもうばいとろうとする連中だって現れそうだ。こんなヤバい代物は、俺にはリスクが大きすぎて売り捌けないな。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "WristBlade_1",
           "text": "暗殺者のための究極の道具だ。これを使うまさにその瞬間まで、刃を隠しておける。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "WristBlade_2",
           "text": "この武器の正確な起源はわかっていない。ハル゠ティブの暗殺者ギルドで使われていたという噂が有名だ。だが俺は嘘だと思う。この造りはハル゠ティブの職人のものとは全く違う。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "WristBlade_3",
           "text": "このからくりには実に魅入られる。俺も仕組みを完全には理解できないが。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibCheckout_Special",
           "text": "よく来たな、大将。客があんたで良かったよ。ここには時々、変わった連中が来る。つい昨日も、流れ者がふらりと入ってきて、走り回ったり、独り言をぶつぶつ言ったりして、俺は冷や汗をかいたぜ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibFirstLore_0",
           "text": "おやおや、それが何だか知っているか。それはハル゠ティブ製だ。一度行ったらそう簡単には忘れられない場所だが、実に複雑な土地でもある。一言で言い表せるような文化じゃないんだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibFirstLore_1",
           "text": "砂の大海に散らばる、部族の集まりだ。それぞれの部族が独自の指導者や慣習や、そして怨恨を抱えている。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibFirstLore_2",
           "text": "昼は焼けつくような暑さで、夜は身を切るような寒さだ。慈悲など微塵もない。だが、そこに住む人々は。これ以上ないほど屈強だ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibFirstLore_3",
           "text": "もちろん、彼らはなるべくしてそうなったんだ。それにあの砂漠の下に潜む生き物は…、あんたは知らないほうが幸せだ。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibLore_A_0",
           "text": "ハル゠ティブの各部族は、自分たちこそが最も古く、強く、正当な支配者であると主張している。",
-          "spriteAddress": null,
-          "videoAddress": null
+          "spriteAddress": "",
+          "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
@@ -15340,6 +15480,566 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibLore_G",
           "text": "ハル゠ティブの交易は、実に楽しい。鉄や木材は王様を質に入れたのかというほど高値がつき、その代わりにこちらはビエスの他のどこにもないような織物や果物を手できる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Bomb_1",
+          "text": "おい、やめろよ！ 試してみるのは構わないが、商品の近くではやめてくれ！",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Bomb_2",
+          "text": "おいおい、カウンターに近すぎたぞ、お前！",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Bomb_3",
+          "text": "あれがどんなものか知りたかったら、カウンターに持って行けばいいだけだぜ！",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Bomb_4",
+          "text": "やめろ！俺の島がラグーンになってしまうのはごめんだ！",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Bomb_5",
+          "text": "うわぁ……ポート・マーケット包囲戦の記憶が蘇ってきたぜ……",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Crystal_MadluEasterEgg",
+          "text": "亡くなった叔父が、かつて「大きな力には大きな責任が伴う」と教えてくれた。君は……責任感のある男だよな？",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Eating_MadluEasterEgg",
+          "text": "めっちゃ腹がへった！",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "ImbueTool_1",
+          "text": "これこそ、センタリの創意工夫の極みだ。魔術師ならこれを「粗雑だ」と言うかもしれないが、役に立つ部分を武器にその場しのぎで取り付ければ済むのに、なぜ何年も魔術を学ぶ必要があるだろうか？",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "ImbueTool_2",
+          "text": "センタリには厳密な意味での魔術師は存在しない。だから、この便利な道具があれば、魔法の素質が全くなくても武器に魔法を宿すことができるのだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "ImbueTool_3",
+          "text": "これは、センタラらしい気の利いた仕掛けだ。戦士が魔法の詠唱について何も知らなくても、刃に魔法を宿させられる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "ImbueTool_4",
+          "text": "センタラの人々は魔法の付与を見て、「うん、これはかなりすごい……さて、魔法が使えない人たちに、どうやってこれを売り込もうか？」と考えたのさ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluArmour_1",
+          "text": "これは実に巧妙な仕組みだ。マドル族は、鎧そのものに結晶技術を組み込んでおり、それによって着用者を温め、極寒の中でも生き延びられるようにしている。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluArmour_2",
+          "text": "アスタリウムには不思議な性質があり、火の魔法は弾き飛されやすい。しかし、普通の炎や熱には注意しろ。火傷を負うことになるからな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluArmour_3",
+          "text": "マドルの鎧職人の技量は恐ろしいほど優れている。ビエスの他のどこでも、これほどのクリスタル技術は見られない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluArmour_4",
+          "text": "あれはマドル製の鎧だ!アスタリウム金属の板は頑丈だが、エラデンでは極めて違法な代物だ。もっとも、マドルの以外ならどこへ行っても高値がつくがな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluArmour_5",
+          "text": "魔術師を生かしてはならない……マドルの人々が言うように。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluBoomerang_1",
+          "text": "あんたの頭上を飛んでいるうちは無害に見えるかもしれないが、本当の危険は、こいつが放った奴の方へ戻り始めた時だ!頭蓋骨を真っ二つに割られるぞ!",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluBoomerang_2",
+          "text": "これを売った奴はアホだ。下にあるマドルの地から来たと言っていた。マドルは凍てついた北の方角、つまり上だろ?",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluChainblade_1",
+          "text": "そいつに気をつけろよ。肌に触れただけでも、俺が掃除で大忙しになるからな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluChainblade_2",
+          "text": "あれは単なる武器じゃない、実は道具でもある。マドル族は建築資材を切断したり、氷を彫ったりするのにも使っているんだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluChainblade_3",
+          "text": "引き裂け!",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluChainblade_4",
+          "text": "素晴らしい。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluFlail_1",
+          "text": "フレイルを使ったことはあるか?ただ振り回すだけで、とてつもない勢いを生み出せる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluFlail_2",
+          "text": "これは普通のフレイルじゃない。内側に組み込まれたマドルの技術のおかげで、狙いを定めてさえいれば、遠くからでも相手の頭を叩き潰せるぞ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluFlail_3",
+          "text": "このフレイルを見た奴はみんな、一体何でこれがつながってるのかと聞いてくる。俺も知りたいところだが、あいにくそいつはマドルが固く守り続けている秘密だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluFlail_4",
+          "text": "このフレイルには、形のある鎖なんてついていないんだ。からかっていると思うかもしれないが、そんなことはない。だって、本当に鎖なんてないんだからな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluFlail_5",
+          "text": "マドルの職人たちは、形のある鎖でつなぐよりも、この設計の方が優れていると言っている。彼らはこれで「物理的な問題」を回避できるのだと言うが、どういう意味なのかはよく分からん。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluGrappleStaff_1",
+          "text": "これは槍とグラップリングフックが一つになったようなものだ。マドルの技術には、いつも驚かされるよ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluGrappleStaff_2",
+          "text": "この杖を使えば、物体を自分の方へ引き寄せられるだけでなく、自分が物体の方へ引き寄せられることもできる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluGrappleStaff_3",
+          "text": "この杖を製作したマドルは、意図せず何かを掴んでしまう事態も想定している。必要なら、引っ掛けた先端部分を切り離してから杖を呼び戻すこともできる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluGrappleStaff_4",
+          "text": "以前、マドルの兵士がこの杖を使って訓練しているのを見たことがある。彼はグラップリングフックを発射し、力強い「こっちへ来い」という叫び声と共に引き戻した。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreA_0",
+          "text": "マドルの大都市について聞いたことはあるか？ 俺は実際にそこへ足を踏み入れたよそ者の数少ない一人だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreA_1",
+          "text": "あのような光景は、他では見たことがない。炎を使わずに輝く水晶のランプ、極寒の中で部屋を暖める機械、そして何に使われるのか皆目見当もつかない奇妙な装置の数々。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreA_2",
+          "text": "クリスタルが埋め込まれた城壁でさえ、強力な結界の力を帯びてパチパチと音を立て、北の野生動物を寄せ付けないようにしていた。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreA_3",
+          "text": "まさに驚異の数々だったが、マドルの人々は秘密主義だ……。徹底していた。彼らは我々に見せたいものだけを見せ、それ以上のことは決して明かそうとはしなかった。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreA_4",
+          "text": "マドゥルの最も興味深い事柄は、固く閉ざされた扉の向こうに隠されている。俺そう強く感じたまま、マドルの国を後にした。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreB_0",
+          "text": "マドルは、昔から凍てつく北の地に住んでいたわけではない。彼らの最も古い伝承によれば、かつてははるか東方の広大な熱帯雨林に住み、ビエスで最も強力な魔術師の一族であったという。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreB_1",
+          "text": "もしかすると、その力は強すぎたのかもしれない。彼らの魔術は、周囲の土地を変容させてしまった。植物は歪み、獣は怪物と化し、やがて森そのものが住人たちに牙をむいた。そしてマドル族は流浪の旅に出た。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreB_2",
+          "text": "諸説あるが、彼らは何世代、あるいは何世紀にもわたり、定住できる新たな土地を求めて放浪した。しかし、ビエスの人々は彼らにほとんど同情を示さなかった。避難所も、救い主もなかった。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreB_3",
+          "text": "ついに北の大陸に定住したとき、彼らは二度と魔術を行わないと誓った。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreB_4",
+          "text": "先祖たちが経験した苦難は、自分たちを助けようともしなかった者たちに対する先祖たちの恨みと同様に、彼らの共通の記憶として深く刻み込まれている。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreB_5",
+          "text": "恨みの中には、彼らの国と同じくらい古いものもある。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreC_0",
+          "text": "マドル人に魔術を操るのかと尋ねれば、彼らはきっぱりと「否」と答えるだろう。呪文の詠唱も、武器への魔力付与も、エンチャントも、すべてが厳格に禁じられている。なにしろ、個人が魔術にクリスタルを用いるのはあまりにも危険すぎるからな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreC_1",
+          "text": "だが、その同じクリスタルを、家を暖めたり、驚くべき装置を動かしたり、あるいは都市全体を覆う巨大な障壁を展開したりする機械に組み込むとしたらどうだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreC_2",
+          "text": "ああ、なるほど。それらは別物ということらしい。あれは「技術」だというわけだ。ふん。まあ、確かにそうかもしれない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreC_3",
+          "text": "とはいえ、マドルの賢者たちは皆、魔術と技術の境界線が厳密にはどこにあるのかを説明することに、多大な時間を費やしてきたことだろう。実に都合の良い区別だことだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreD_0",
+          "text": "ダルガリア保存協会が、マドル族の男を研究の助手として雇っているという噂を耳にした。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreD_1",
+          "text": "これは実に幸運な出来事だった。というのも、マドル人は今でも古いダルガリア語の文字を使っているのだ。そして、この男は、協会が何年もかけて解読しようとしてきた古い言語や文化の一部を理解していたのだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreD_2",
+          "text": "しかし、それが何を意味するのか。マドル族が部外者に知識を共有するとは。もしマドルが彼のしたことを知ったら、まともな裁判すらなされないだろう。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreD_3",
+          "text": "彼らは彼を裏切り者と呼ぶだろう。そしてマドゥルでは、裏切り者は長くは生きられない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreE_0",
+          "text": "考古学者たちは、ダルガリア人の起源は現在のエラデンにあたる地域にあると考えているが、彼らの帝国は実際にはバイエス全土にまたがっていた。ハレーゼのダルガリア人、センタラのダルガリア人、さらにはマドルのダルガリア人さえも存在した。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreE_1",
+          "text": "帝国の崩壊に伴い、ほとんどの国はその遺産の多くを失ってしまった。言語は変わり、習俗は消え去り、古の知識はかすかに記憶に残る物語となってしまった。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreE_2",
+          "text": "しかし、マドルは違う。彼らの建築様式はダルガリアの遺跡に見られるものと幾分似ており、技術も多くの点で同じ原理を踏襲している。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreE_3",
+          "text": "彼らは今もなお、古代ダルガリア文字を書き続けている。ビエスのどの民族よりも、マドルの人々は古代帝国にまで遡る歴史の糸を保ち続けているようだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreE_4",
+          "text": "彼らの知識のうち、どれほどが再発見されたものなのか、あるいは、忘れられずにいただけのものなのか、考えさせられる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreIntro_0",
+          "text": "なるほど、これは紛れもなくマドルの職人技だ。マドルは遥か北の極寒の地に位置する、謎に満ちた古い国であり、その気候と同様に、よそ者に対しては極めて排他的な態度をとる。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreIntro_1",
+          "text": "マドルの人々は徹底した孤立主義と秘密主義を貫いており、その技術力はバイエスの大半の人々が想像するよりもはるかに進んでいる。彼らはクリスタルを動力源として、単純な家庭用機器から都市を囲む巨大な防衛設備に至るまで、あらゆる種類の驚くべき機械を動かしているのだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreIntro_2",
+          "text": "興味深いことに、彼らは魔術を徹底的に嫌悪している。呪文も、強化魔法も、個人による魔術の行使も一切認めない。ただし、機械の内部にクリスタルを組み込むことに関しては、全く別物として扱っているようだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreIntro_3",
+          "text": "かつて祖先がビエス東部の熱帯雨林から追われて以来、彼らはそうした姿勢と、ビエスの他の地域に対する少なからぬ怨恨を抱き続けてきた。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluLoreIntro_4",
+          "text": "そして、その根底には、文字や建築、技術といったあらゆる面に、明らかにダルガリア的な要素が息づいている。他のどの国よりも、マドルという国は、完全には消滅しなかったかつての帝国の断片のような雰囲気を漂わせているのだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluWeapons_1",
+          "text": "マドル製の武器は、ビエスでも最高級の品だ。クリスタル仕掛けと精密な金属細工は、どうやって組み上げられているのか、俺にもさっぱり分からない代物さ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluWeapons_2",
+          "text": "マドルの外でこれらを見かけることはまずない。マドルの民は、自分たちの秘密と同じくらい、この武器を厳重に守っているからな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluWeapons_3",
+          "text": "見事な職人技だろう?だが困ったことに、もし壊れたら、マドルの外で修理できる人間を見つけるのは至難の業だ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluWeapons_4",
+          "text": "マドル製武器の見た目を真似ることは簡単だ。だが、その中身となると話は別で、誰も再現できていない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluWeapons_5",
+          "text": "ただの武器じゃない。マドルの職人は、これを単なる刃物ではなく、機械のように作り上げているんだ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluWeapons_6",
+          "text": "本来なら、この武器がマドルの外に出ることはあり得ないはずなんだが、まあ、俺の店の在庫には「本来ここにありえないもの」が他にも山ほどあるからな。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "NoSale_1",
+          "text": "悪いが売り物じゃない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "NoSale_2",
+          "text": "悪いな友よ。それを買い取る気にはならない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "NoSale_3",
+          "text": "悪いが、そいつを売りさばくあてを思いつかない。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Poo_MadluEasterEgg",
+          "text": "なんだ…、これは…。お宝か?",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Refund_1",
+          "text": "気が変わったのか?",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Refund_2",
+          "text": "返品したいのかい?全額返金できるぜ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Refund_3",
+          "text": "お気に召さなかったか?ここなら、もっと君に合うものが見つかるはずさ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Refund_4",
+          "text": "おや、気が変わったのかい?いいさ、代金を返そう。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Refund_5",
+          "text": "買い取った品をすぐに法外な値段で棚に並べるような商売人を見かけることがあるんだ。腹立たしい話だろ?",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "SellJunk_1",
+          "text": "ふむ、これなら売り捌けそうだ。買い取らせてもらうよ。",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "SellJunk_2",
+          "text": "うーん、これには、売り値を高めるような面白い逸話でもあるのかい?",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "SellJunk_3",
+          "text": "多少の手入れは必要になりそうだが、喜んで引き取らせてもらうぜ!",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "SellJunk_4",
+          "text": "これをガラクタと呼ぶ人もいるが、俺にとっては宝物さ!",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Skull_MadluEasterEgg",
+          "text": "ああ、哀れなヨリック。ホレイショー、私は彼を知ってる……。ん、今なんて言った?",
           "spriteAddress": null,
           "videoAddress": null
         }
@@ -15556,6 +16256,27 @@
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibDalgDesc",
           "text": "ハル゠ティブのダルガリア遺跡",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Madlu",
+          "text": "Madlu",
+          "spriteAddress": null,
+          "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluOutpostDesc",
+          "text": "Madlu Outpost",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "MadluDalgDesc",
+          "text": "Madlu Dalgarian Ruin",
           "spriteAddress": "",
           "videoAddress": ""
         }
@@ -16543,6 +17264,13 @@
           "text": "剣と板セット",
           "spriteAddress": null,
           "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "BundleArmorMadluName",
+          "text": "マドルの戦士セット",
+          "spriteAddress": "",
+          "videoAddress": ""
         }
       ]
     },
@@ -16633,6 +17361,250 @@
           "text": "マデネ",
           "spriteAddress": null,
           "videoAddress": null
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "InfinitePotions",
+          "text": "無限ポーション",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RandomLightning",
+          "text": "ランダムな落雷",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "AssetQuality",
+          "text": "アセット品質",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "AssetQualityRestartRequired",
+          "text": "変更を反映するにはゲームを再起動してください",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FoveatedRendering",
+          "text": "Foveated Rendering",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "Fixed",
+          "text": "Fixed",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "EyeGaze",
+          "text": "Eye Gaze",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FoveatedRenderingDebug",
+          "text": "Foveated Rendering Debug View",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "HapticStrength",
+          "text": "ハプティクスの強度",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "FingerTracking",
+          "text": "指トラッキング",
+          "spriteAddress": "",
+          "videoAddress": ""
+        }
+      ]
+    },
+    {
+      "$type": "ThunderRoad.TextData+TextGroup, ThunderRoad",
+      "id": "LoreMadlu",
+      "texts": [
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog1Title",
+          "text": "杖の研究日誌 1 (1/3)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog1",
+          "text": "杖の研究日誌 1\n\n\tI feel that we're so close to our goal, but it feels impossibly far from reach.\nEvery step forward sends us thousands of years in the past, and closer to our salvation.",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog1Title_2",
+          "text": "杖の研究日誌 1 (2/3)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog1_2",
+          "text": "And yet, I'm still missing something essential in our design, but I can't possibly grasp what it is.\n\nIf only I could have access to Syndanex legendary blueprints. All this knowledge is lost in time,",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog1Title_3",
+          "text": "杖の研究日誌 1 (3/3)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog1_3",
+          "text": "pray the Lore we will regain it in time.\n\nI'll look into my synthetic core equations once again.\n\nSháyetzur",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2Title",
+          "text": "杖の研究日誌 2 (1/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2",
+          "text": "Rod Research Log 2\n\n\tAnother crate came from Eraden by a Sentari trader they trust.\nThey copied lines, page after page, from the tablets they pulled out of the Dalgarian ruins.",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2Title_2",
+          "text": "杖の研究日誌 Log 2 (2/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2_2",
+          "text": "They are starting to get the lettering system, the shapes are easy once you have seen them.\nWhat they cannot do is hear the words. Last month they sent me a maintenance notice and asked whether it was a prayer.",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2Title_3",
+          "text": "杖の研究日誌 2 (3/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2_3",
+          "text": "So I translated it for them and send it back south.\nRaein seems to trust in my translation more than in my engineering.\nEvery Madene child could translate for them,",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2Title_4",
+          "text": "杖の研究日誌 2 (4/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog2_4",
+          "text": "but if anyone in the city knew what I am doing, I would be long dead.\n\nSháyetzur",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3Title",
+          "text": "杖の研究日誌 3 (1/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3",
+          "text": "Rod Research Log 3\n\n\tToday, my frustration with my people is maximal.\nWe swore never to take the crystal into ourselves. We kept that pact, for centuries. And yet we find every possible means to go around our own moral rules.",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3Title_2",
+          "text": "杖の研究日誌 3 (2/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3_2",
+          "text": "The city vents all its excess right into the planet core, and we don't blink an eye.\nSixty years of pushing sorcery into Byeth's core and calling it wisdom.\nOur ancestors carried us out of the rainforest,",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3Title_3",
+          "text": "杖の研究日誌 3 (3/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3_3",
+          "text": "and yet our greed resurfaces the moment the threats are gone. The Dalgarians had their Khemenet saviour, but Sorcery power is ours, and we destroy everything around us in the process.",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3Title_4",
+          "text": "杖の研究日誌 3 (4/4)",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "RodResearchLog3_4",
+          "text": "We are defying our environment and it is answering.\n\nBut if succeed on time, and don't get caught, we will be all saved.\n\nSháyetzur",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "InfuserTutorialTitle",
+          "text": "Infuser Tutorial",
+          "spriteAddress": "",
+          "videoAddress": ""
+        },
+        {
+          "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
+          "id": "InfuserTutorial",
+          "text": "Sháyetzur,\\n\\nHere are 3 more staves for you. We cannot keep on delivering them to you for much longer: your results are mostly inconclusive so far and they are getting increasingly difficult to obtain in Eraden, so Raein is getting impatient. I believe in your work, but right now my margin of action is very limited.\\n\\nI hope for your success,\\n\\nEfaryn",
+          "spriteAddress": "",
+          "videoAddress": ""
         }
       ]
     }
@@ -18976,7 +19948,7 @@
     {
       "$type": "ThunderRoad.TextData+Wave, ThunderRoad",
       "id": "SpecialWarzoneVIPHard",
-      "title": "要人警護（難しい",
+      "title": "要人警護 (難しい)",
       "description": "1対30の暗殺計画だ。要人を『眼』の手から守れ。"
     },
     {
@@ -19182,6 +20154,18 @@
       "id": "KharTibSorceryOnly",
       "title": "魔法のみ",
       "description": "この勢力の魔法使いと戦う。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Wave, ThunderRoad",
+      "id": "MadluDuel",
+      "title": "マドルの魔術師狩り",
+      "description": "魔法耐性を持つ重装甲のマドルの戦士たちと死闘を繰り広げよ。"
+    },
+    {
+      "$type": "ThunderRoad.TextData+Wave, ThunderRoad",
+      "id": "MadluFull",
+      "title": "標準",
+      "description": "この勢力の全ての種類の敵と戦う。"
     }
   ]
 }
