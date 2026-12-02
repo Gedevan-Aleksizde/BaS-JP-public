@@ -15492,14 +15492,14 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibLore_B_2",
-          "text": "Khar-Tib’s strength has always been tempered by its lack of cohesion… unify it, and you’ve got something the rest of the world should worry about.",
+          "text": "ハル゠ティブの軍事力は、彼らの団結力のなさによって常に差し引かれてきた…。だが、もしひとたび彼らが一つにまとまれば、他の国々にとって脅威となるだろう。",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "KharTibLore_C_0",
-          "text": "ハル゠ティブの軍事力は、彼らの団結力のなさによって常に抑えられてきた…。だが、もしひとたび彼らが一つにまとまれば、他の国々にとって脅威となるだろう。",
+          "text": "ハル゠ティブの軍事力は、彼らの団結力のなさによって常に差し引かれてきた…。だが、もしひとたび彼らが一つにまとまれば、他の国々にとって脅威となるだろう。",
           "spriteAddress": null,
           "videoAddress": null
         },
@@ -16324,21 +16324,21 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "Madlu",
-          "text": "Madlu",
+          "text": "マドル",
           "spriteAddress": null,
           "videoAddress": null
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "MadluOutpostDesc",
-          "text": "Madlu Outpost",
+          "text": "マドルの前哨基地",
           "spriteAddress": "",
           "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "MadluDalgDesc",
-          "text": "Madlu Dalgarian Ruin",
+          "text": "マドルのダルガリア遺跡",
           "spriteAddress": "",
           "videoAddress": ""
         }
@@ -17455,28 +17455,28 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "FoveatedRendering",
-          "text": "Foveated Rendering",
+          "text": "中心窩レンダリング",
           "spriteAddress": "",
           "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "Fixed",
-          "text": "Fixed",
+          "text": "固定",
           "spriteAddress": "",
           "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "EyeGaze",
-          "text": "Eye Gaze",
+          "text": "視線",
           "spriteAddress": "",
           "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "FoveatedRenderingDebug",
-          "text": "Foveated Rendering Debug View",
+          "text": "中心窩レンダリングのデバッグ視点",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17510,7 +17510,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog1",
-          "text": "杖の研究日誌 1\n\n\tI feel that we're so close to our goal, but it feels impossibly far from reach.\nEvery step forward sends us thousands of years in the past, and closer to our salvation.",
+          "text": "杖の研究日誌 1\n\n\t目標はすぐそこにあるように感じられる一方で、どうしても手の届かないほど遠くにも思える。\n一歩前へ進むたびに、私たちは数千年もの過去へと遡り、それと同時に、救いへと近づいていくのだ。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17524,7 +17524,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog1_2",
-          "text": "And yet, I'm still missing something essential in our design, but I can't possibly grasp what it is.\n\nIf only I could have access to Syndanex legendary blueprints. All this knowledge is lost in time,",
+          "text": "それでも、我々の設計には何か重要なものが欠けており、それが何なのか全く分からない。\n\nシンダネックスの伝説の設計図に触れる機会があればよいのに。この知識は全て、時の流れの中で失われてしまったのだ。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17538,7 +17538,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog1_3",
-          "text": "pray the Lore we will regain it in time.\n\nI'll look into my synthetic core equations once again.\n\nSháyetzur",
+          "text": "いつか取り戻せるよう、ロアに祈ろう。\n\n私は自分の合成核方程式をもう一度見直してみることにする。\n\nシャーイェツル",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17552,7 +17552,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog2",
-          "text": "Rod Research Log 2\n\n\tAnother crate came from Eraden by a Sentari trader they trust.\nThey copied lines, page after page, from the tablets they pulled out of the Dalgarian ruins.",
+          "text": "杖の研究日誌 2\n\n\tエラデンから、彼らが信頼しているセンタラ商人を通じて、再び木箱が届いた。\nその中には、ダルガリアの遺跡から回収された石板から書き写された記録が、何ページにもわたって収められていた。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17566,7 +17566,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog2_2",
-          "text": "They are starting to get the lettering system, the shapes are easy once you have seen them.\nWhat they cannot do is hear the words. Last month they sent me a maintenance notice and asked whether it was a prayer.",
+          "text": "彼らは文字体系を理解し始めている。一度形を見てしまえば、覚えるのは容易だ。\n彼らには言葉を耳で聞き取ることができない。先月、彼らは私に保守点検の通知を送ってきて、これは祈りの言葉なのかと尋ねてきた。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17580,7 +17580,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog2_3",
-          "text": "So I translated it for them and send it back south.\nRaein seems to trust in my translation more than in my engineering.\nEvery Madene child could translate for them,",
+          "text": "そこで、翻訳して南へ送り返した。\nラエインは私の工学技術よりも私の翻訳を信頼しているらしい。\nマドルの子供なら誰でも翻訳できるだろう。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17594,7 +17594,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog2_4",
-          "text": "but if anyone in the city knew what I am doing, I would be long dead.\n\nSháyetzur",
+          "text": "だが、もし街の誰かが私のしていることを知っていたら、私はとうの昔に殺されていただろう。\n\nシャーイェツル",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17608,7 +17608,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog3",
-          "text": "Rod Research Log 3\n\n\tToday, my frustration with my people is maximal.\nWe swore never to take the crystal into ourselves. We kept that pact, for centuries. And yet we find every possible means to go around our own moral rules.",
+          "text": "杖の研究日誌 3\n\n\t今日、私は同胞に対してこれ以上ないほどの苛立ちを覚えている。我々は、決してクリスタルを自らの体内に取り込まないと誓い合ったはずだ。その誓約を、何世紀もの間、我々は守り続けてきた。それだというのに、我々は自分たちで定めた道徳的規範をすり抜けるためのあらゆる手段を、見つけ出そうとしているのだ。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17622,7 +17622,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog3_2",
-          "text": "The city vents all its excess right into the planet core, and we don't blink an eye.\nSixty years of pushing sorcery into Byeth's core and calling it wisdom.\nOur ancestors carried us out of the rainforest,",
+          "text": "都市は余剰分をすべて惑星核へと排出しているが、私たちはそれを平然と見ている。\n60年もの間、魔術をビエスの核へと注ぎ込み、それを知恵と呼んできたのだ。そして私たちの先祖が、私たちを熱帯雨林から追放することとなった。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17636,7 +17636,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog3_3",
-          "text": "and yet our greed resurfaces the moment the threats are gone. The Dalgarians had their Khemenet saviour, but Sorcery power is ours, and we destroy everything around us in the process.",
+          "text": "にもかかわらず、脅威が去った途端、我々の貪欲さは再び頭をもたげる。かつてのダルガリア人にはヘメネトという救い主がいたが、魔術の力は私たちのものであり、私たちはその力を行使する過程で、周囲のすべてを破壊し尽くしてしまうのだ。",
           "spriteAddress": "",
           "videoAddress": ""
         },
@@ -17650,21 +17650,21 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "RodResearchLog3_4",
-          "text": "We are defying our environment and it is answering.\n\nBut if succeed on time, and don't get caught, we will be all saved.\n\nSháyetzur",
+          "text": "我々は環境に抗っており、環境もそれに応えている。\n\nだが、期限内に成功し、発見されることもなければ、私たちは皆救われるだろう。\n\nシャーイェツル",
           "spriteAddress": "",
           "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "InfuserTutorialTitle",
-          "text": "Infuser Tutorial",
+          "text": "注入器の手引き",
           "spriteAddress": "",
           "videoAddress": ""
         },
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "InfuserTutorial",
-          "text": "Sháyetzur,\\n\\nHere are 3 more staves for you. We cannot keep on delivering them to you for much longer: your results are mostly inconclusive so far and they are getting increasingly difficult to obtain in Eraden, so Raein is getting impatient. I believe in your work, but right now my margin of action is very limited.\\n\\nI hope for your success,\\n\\nEfaryn",
+          "text": "シャーイェツルへ\n\n杖をさらに3本送る。これ以上、継続して杖を届けることは難しい状況だ。これまでの結果はほとんどが決定的なものとは言えず、しかもエラデンで杖を入手することもますます困難になっている。そのため、ラエインも苛立ちを募らせている。私はあなたの取り組みを信じているが、今私にできることも非常に限られている。\n\n成功を祈る。\n\nエファリン",
           "spriteAddress": "",
           "videoAddress": ""
         }
@@ -19457,8 +19457,8 @@
     {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
       "id": "SwordLongRaktaZhanmadao",
-      "name": "Sunderer",
-      "description": "A greatsword build for maximizing hewing damage and nothing else. Used by the more daring individuals of Raike infantry, as it could not be wielded with a shield, nor keep the wielder at a safe distance from the target."
+      "name": "斬断刀",
+      "description": "斬撃に特化して作られた大剣だ。盾を併用することも、標的から安全な間合いを保つ使い方もできないため、ラクタ兵の中でも特に命知らずな者たちが用いた。"
     },
     {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
@@ -19679,7 +19679,7 @@
     {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
       "id": "AxeLongKharTibWarpick",
-      "name": "War Talon",
+      "name": "軍用鉤爪",
       "description": "軍用つるはしと鎌を合成したハル゠ティブの武器だ。ハル゠ティブの砂漠に住む生物の恐ろしい鈎爪を参考にしたという。"
     },
     {
@@ -19998,7 +19998,7 @@
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
       "id": "Gong",
       "name": "ゴング",
-      "description": "Gong doing «dong»。"
+      "description": "「ゴング!」と鳴るからゴング。"
     },
     {
       "$type": "ThunderRoad.TextData+Item, ThunderRoad",
