@@ -8211,7 +8211,7 @@
         {
           "$type": "ThunderRoad.TextData+TextID, ThunderRoad",
           "id": "Body",
-          "text": "身体",
+          "text": "肉体",
           "spriteAddress": null,
           "videoAddress": null
         },
